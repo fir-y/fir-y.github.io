@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { NAV, TICKETING_PAGE_URL, link } from "@/lib/config";
@@ -22,7 +23,7 @@ export function Header() {
       <div className="mx-auto max-w-5xl rounded-[1.75rem] bg-white/85 shadow-[0_8px_30px_-10px_rgba(20,23,58,.25)] ring-1 ring-black/5 backdrop-blur-lg">
         <div className="flex h-14 items-center justify-between pl-5 pr-2.5">
           <a href="#home" className="flex items-center gap-2.5" aria-label="Campus Expo 2027">
-            <Image src="/logo.png" alt="" width={24} height={39} className="h-8 w-auto" priority />
+            <Image src={asset("/logo.png")} alt="" width={24} height={39} className="h-8 w-auto" priority />
             <span className="text-base font-extrabold leading-none tracking-tight"><span className="grad-text">CAMPUS EXPO</span> <span className="font-light text-teal">2027</span></span>
           </a>
           <nav className="hidden gap-1 md:flex" aria-label="Utama">

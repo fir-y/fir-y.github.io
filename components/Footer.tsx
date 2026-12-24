@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { Instagram } from "lucide-react";
 import { NAV } from "@/lib/config";
 import { SOCIALS } from "@/lib/extras";
@@ -8,7 +9,7 @@ export function Footer() {
     <footer className="bg-[linear-gradient(180deg,#fff,#e6f2ea)] px-5 pb-8 pt-16">
       <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <a href="#home" className="flex items-center gap-3"><Image src="/logo.png" alt="" width={28} height={45} className="h-10 w-auto" /><span className="text-xl font-extrabold"><span className="grad-text">CAMPUS EXPO</span> <span className="font-light text-teal">2027</span></span></a>
+          <a href="#home" className="flex items-center gap-3"><Image src={asset("/logo.png")} alt="" width={28} height={45} className="h-10 w-auto" /><span className="text-xl font-extrabold"><span className="grad-text">CAMPUS EXPO</span> <span className="font-light text-teal">2027</span></span></a>
           <p className="mt-3 max-w-xs text-sm text-ink/60">Explore your future at Campus Expo 2027.</p>
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2">{NAV.map((n) => <a key={n.id} href={`#${n.id}`} className="w-fit text-sm font-semibold text-ink/65 hover:text-indigo">{n.label}</a>)}</nav>

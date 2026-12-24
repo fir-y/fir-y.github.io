@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useEffect, useRef } from "react";
 import { LANYARD_SRC } from "@/lib/extras";
 
@@ -36,7 +37,7 @@ export function Lanyard() {
         {LANYARD_SRC ? <img src={LANYARD_SRC} alt="" draggable={false} className="w-full drop-shadow-xl" /> : (
           <div className="brand-grad flex h-52 flex-col items-center justify-center gap-2 rounded-3xl p-4 text-center text-white shadow-2xl ring-4 ring-white/60">
             <span className="h-3 w-14 rounded-full bg-white/70" />
-            <Image src="/logo.png" alt="" width={50} height={80} draggable={false} className="h-20 w-auto rounded-xl bg-white/90 p-2" />
+            <Image src={asset("/logo.png")} alt="" width={50} height={80} draggable={false} className="h-20 w-auto rounded-xl bg-white/90 p-2" />
             <p className="text-base font-extrabold leading-tight">CAMPUS EXPO<br /><span className="font-light">2027</span></p>
           </div>
         )}
